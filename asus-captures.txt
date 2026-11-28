@@ -1,0 +1,248 @@
+«### hostname: NB-CFR-005»
+‘### mokutil —sb-state’
+Usage:
+  mokutil OPTIONS [ARGS...]
+
+Options:
+  --help, -h				Show help
+  --list-enrolled, -l			List the enrolled keys
+  --list-new, -N			List the keys to be enrolled
+  --list-delete, -D			List the keys to be deleted
+  --import, -i <der file...>		Import keys
+  --delete, -D <der file...>		Delete specific keys
+  --revoke-import			Revoke the import request
+  --revoke-delete			Revoke the delete request
+  --export, -x				Export keys to files
+  --password, -p			Set MOK password
+  --clear-password, -c			Clear MOK password
+  --disable-validation			Disable signature validation
+  --enable-validation			Enable signature validation
+  --sb-state				Show SecureBoot State
+  --test-key, -t <der file>		Test if the key is enrolled or not
+  --reset				Reset MOK list
+  --generate-hash[=password], -g	Generate the password hash
+  --ignore-db				Ignore DB for validation
+  --use-db				Use DB for validation
+  --import-hash <hash>			Import a hash into MOK or MOKX
+  --delete-hash <hash>			Delete a hash in MOK or MOKX
+  --set-verbosity <true/false>		Set the verbosity bit for shim
+  --set-fallback-verbosity <true/false>	Set the verbosity bit for fallback
+  --set-fallback-noreboot <true/false>	Prevent fallback from automatically rebooting
+  --trust-mok				Trust MOK keys within the kernel keyring
+  --untrust-mok				Do not trust MOK keys
+  --set-sbat-policy <latest/automatic>	Apply Latest or Automatic SBAT revocations
+  --set-ssp-policy <latest/automatic/delete>
+					Apply Latest, Automatic, or delete SkuSiPolicy
+  --pk					List the keys in PK
+  --kek					List the keys in KEK
+  --db					List the keys in db
+  --dbx					List the keys in dbx
+  --timeout <-1,0..0x7fff>		Set the timeout for MOK prompt
+  --list-sbat-revocations		List the entries in SBAT
+
+Supplimentary Options:
+  --hash-file, -f <hash file>		Use the specific password hash
+  --root-pw, -P				Use the root password
+  --mok, -m				Manipulate the MOK list
+  --mokx, -X				Manipulate the MOK blacklist
+  --ca-check				Check if CA of the key is enrolled/blocked
+  --ignore-keyring			Don't check if the key is the kernel keyring
+  --short				When listing keys print them in a concise form
+  --all, -a				When listing keys print all databases
+‘### lspci -Dnnk’
+0000:00:00.0 Host bridge [0600]: Intel Corporation Meteor Lake-H 6p+8e cores Host Bridge/DRAM Controller [8086:7d01] (rev 04)
+	Subsystem: ASUSTeK Computer Inc. Device [1043:1a63]
+	Kernel driver in use: igen6_edac
+	Kernel modules: igen6_edac
+0000:00:02.0 VGA compatible controller [0300]: Intel Corporation Meteor Lake-P [Intel Arc Graphics] [8086:7d55] (rev 08)
+	DeviceName: VGA
+	Subsystem: ASUSTeK Computer Inc. Device [1043:1a63]
+	Kernel driver in use: i915
+	Kernel modules: i915, xe
+0000:00:04.0 Signal processing controller [1180]: Intel Corporation Meteor Lake-P Dynamic Tuning Technology [8086:7d03] (rev 04)
+	Subsystem: ASUSTeK Computer Inc. Device [1043:1a63]
+	Kernel driver in use: proc_thermal_pci
+	Kernel modules: processor_thermal_device_pci
+0000:00:06.0 PCI bridge [0604]: Intel Corporation Arrow Lake-H/U PCIe Root Port #11 (PXPE) [8086:7ecb] (rev 10)
+	Subsystem: ASUSTeK Computer Inc. Device [1043:1a63]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+0000:00:07.0 PCI bridge [0604]: Intel Corporation Meteor Lake-P Thunderbolt 4 PCI Express Root Port #0 [8086:7ec4] (rev 10)
+	Subsystem: ASUSTeK Computer Inc. Device [1043:1a63]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+0000:00:07.1 PCI bridge [0604]: Intel Corporation Meteor Lake-P Thunderbolt 4 PCI Express Root Port #1 [8086:7ec5] (rev 10)
+	Subsystem: ASUSTeK Computer Inc. Device [1043:1a63]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+0000:00:08.0 System peripheral [0880]: Intel Corporation Meteor Lake-P Gaussian & Neural-Network Accelerator [8086:7e4c] (rev 20)
+	Subsystem: ASUSTeK Computer Inc. Device [1043:1a63]
+0000:00:0a.0 Signal processing controller [1180]: Intel Corporation Meteor Lake-P Platform Monitoring Technology [8086:7d0d] (rev 01)
+	Subsystem: ASUSTeK Computer Inc. Device [1043:1a63]
+	Kernel driver in use: intel_vsec
+	Kernel modules: intel_vsec
+0000:00:0b.0 Processing accelerators [1200]: Intel Corporation Meteor Lake NPU [8086:7d1d] (rev 04)
+	Subsystem: ASUSTeK Computer Inc. Device [1043:20bf]
+	Kernel driver in use: intel_vpu
+	Kernel modules: intel_vpu
+0000:00:0d.0 USB controller [0c03]: Intel Corporation Meteor Lake-P Thunderbolt 4 USB Controller [8086:7ec0] (rev 10)
+	Subsystem: ASUSTeK Computer Inc. Device [1043:1a63]
+	Kernel driver in use: xhci_hcd
+	Kernel modules: xhci_pci
+0000:00:0d.2 USB controller [0c03]: Intel Corporation Meteor Lake-P Thunderbolt 4 NHI #0 [8086:7ec2] (rev 10)
+	Subsystem: ASUSTeK Computer Inc. Device [1043:1a63]
+	Kernel driver in use: thunderbolt
+	Kernel modules: thunderbolt
+0000:00:12.0 Serial controller [0700]: Intel Corporation Meteor Lake-P Integrated Sensor Hub [8086:7e45] (rev 20)
+	Subsystem: ASUSTeK Computer Inc. Device [1043:1a63]
+	Kernel driver in use: intel_ish_ipc
+	Kernel modules: intel_ish_ipc
+0000:00:14.0 USB controller [0c03]: Intel Corporation Meteor Lake-P USB 3.2 Gen 2x1 xHCI Host Controller [8086:7e7d] (rev 20)
+	Subsystem: ASUSTeK Computer Inc. Device [1043:201f]
+	Kernel driver in use: xhci_hcd
+	Kernel modules: xhci_pci
+0000:00:14.2 RAM memory [0500]: Intel Corporation Meteor Lake-H/U Shared SRAM [8086:7e7f] (rev 20)
+	Subsystem: ASUSTeK Computer Inc. Device [1043:1a63]
+	Kernel driver in use: intel_pmc_ssram_telemetry
+	Kernel modules: intel_pmc_ssram_telemetry
+0000:00:14.3 Network controller [0280]: Intel Corporation Meteor Lake PCH CNVi WiFi [8086:7e40] (rev 20)
+	DeviceName: WLAN
+	Subsystem: Intel Corporation Wi-Fi 6E AX211 160MHz [8086:0094]
+	Kernel driver in use: iwlwifi
+	Kernel modules: iwlwifi
+0000:00:15.0 Serial bus controller [0c80]: Intel Corporation Meteor Lake-P Serial IO I2C Controller #0 [8086:7e78] (rev 20)
+	Subsystem: ASUSTeK Computer Inc. Device [1043:1a63]
+	Kernel driver in use: intel-lpss
+	Kernel modules: intel_lpss_pci
+0000:00:15.1 Serial bus controller [0c80]: Intel Corporation Meteor Lake-P Serial IO I2C Controller #1 [8086:7e79] (rev 20)
+	Subsystem: ASUSTeK Computer Inc. Device [1043:1a63]
+	Kernel driver in use: intel-lpss
+	Kernel modules: intel_lpss_pci
+0000:00:16.0 Communication controller [0780]: Intel Corporation Meteor Lake-P CSME HECI #1 [8086:7e70] (rev 20)
+	Subsystem: ASUSTeK Computer Inc. Device [1043:1a63]
+	Kernel driver in use: mei_me
+	Kernel modules: mei_me
+0000:00:1e.0 Communication controller [0780]: Intel Corporation Meteor Lake-P Serial IO UART Controller #0 [8086:7e25] (rev 20)
+	Subsystem: ASUSTeK Computer Inc. Device [1043:1a63]
+	Kernel driver in use: intel-lpss
+	Kernel modules: intel_lpss_pci
+0000:00:1e.3 Serial bus controller [0c80]: Intel Corporation Meteor Lake-P Serial IO SPI Controller #1 [8086:7e30] (rev 20)
+	Subsystem: ASUSTeK Computer Inc. Device [1043:1a63]
+	Kernel driver in use: intel-lpss
+	Kernel modules: intel_lpss_pci
+0000:00:1f.0 ISA bridge [0601]: Intel Corporation Meteor Lake-H eSPI Controller [8086:7e02] (rev 20)
+	Subsystem: ASUSTeK Computer Inc. Device [1043:1a63]
+0000:00:1f.3 Multimedia audio controller [0401]: Intel Corporation Meteor Lake-P HD Audio Controller [8086:7e28] (rev 20)
+	Subsystem: ASUSTeK Computer Inc. Device [1043:1a63]
+	Kernel driver in use: sof-audio-pci-intel-mtl
+	Kernel modules: snd_sof_pci_intel_mtl, snd_hda_intel
+0000:00:1f.4 SMBus [0c05]: Intel Corporation Meteor Lake-P SMBus Controller [8086:7e22] (rev 20)
+	Subsystem: ASUSTeK Computer Inc. Device [1043:1a63]
+	Kernel driver in use: i801_smbus
+	Kernel modules: i2c_i801
+0000:00:1f.5 Serial bus controller [0c80]: Intel Corporation Meteor Lake-P SPI Controller [8086:7e23] (rev 20)
+	Subsystem: ASUSTeK Computer Inc. Device [1043:1a63]
+	Kernel driver in use: intel-spi
+	Kernel modules: spi_intel_pci
+0000:01:00.0 Non-Volatile memory controller [0108]: Micron Technology Inc 2400 NVMe SSD (DRAM-less) [1344:5413] (rev 03)
+	Subsystem: Micron Technology Inc Device [1344:1100]
+	Kernel driver in use: nvme
+	Kernel modules: nvme
+‘### lsusb’
+Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+Bus 003 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+Bus 003 Device 002: ID 09da:0025 A4Tech Co., Ltd. A4tech 2.4G Wireless Device
+Bus 003 Device 003: ID 3277:0055 Shinetech USB2.0 FHD UVC WebCam
+Bus 003 Device 004: ID 8087:0033 Intel Corp. AX211 Bluetooth
+Bus 004 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+‘### asound cards’
+ 0 [sofhdadsp      ]: sof-hda-dsp - sof-hda-dsp
+                      ASUSTeKCOMPUTERINC.-ASUSZenbook14UX3405MA_UX3405MA-1.0-UX3405MA
+‘### dmesg audio/i2c’
+‘### fstab’
+# /etc/fstab: static file system information.
+#
+# Use 'blkid' to print the universally unique identifier for a
+# device; this may be used with UUID= as a more robust way to name devices
+# that works even if disks are added and removed. See fstab(5).
+#
+# <file system> <mount point>   <type>  <options>       <dump>  <pass>
+# / was on /dev/nvme0n1p2 during curtin installation
+/dev/disk/by-uuid/72e62ef2-cabb-4e72-9ae6-33147f0d01b5 / ext4 defaults 0 1
+# /boot/efi was on /dev/nvme0n1p1 during curtin installation
+/dev/disk/by-uuid/C9C9-1CBD /boot/efi vfat defaults 0 1
+/swap.img	none	swap	sw	0	0
+‘### efibootmgr -v’
+BootCurrent: 0004
+Timeout: 1 seconds
+BootOrder: 0004,0000
+Boot0000* Windows Boot Manager	VenHw(99e275e7-75a0-4b37-a2e6-c5385e6c00cb)57494e444f5753000100000088000000780000004200430044004f0042004a004500430054003d007b00390064006500610038003600320063002d0035006300640064002d0034006500370030002d0061006300630031002d006600330032006200330034003400640034003700390035007d00000030000100000010000000040000007fff0400
+      dp: 01 04 14 00 e7 75 e2 99 a0 75 37 4b a2 e6 c5 38 5e 6c 00 cb / 7f ff 04 00
+    data: 57 49 4e 44 4f 57 53 00 01 00 00 00 88 00 00 00 78 00 00 00 42 00 43 00 44 00 4f 00 42 00 4a 00 45 00 43 00 54 00 3d 00 7b 00 39 00 64 00 65 00 61 00 38 00 36 00 32 00 63 00 2d 00 35 00 63 00 64 00 64 00 2d 00 34 00 65 00 37 00 30 00 2d 00 61 00 63 00 63 00 31 00 2d 00 66 00 33 00 32 00 62 00 33 00 34 00 34 00 64 00 34 00 37 00 39 00 35 00 7d 00 00 00 30 00 01 00 00 00 10 00 00 00 04 00 00 00 7f ff 04 00
+Boot0004* Ubuntu	HD(1,GPT,b7deab85-9ae5-4146-9bd2-bfb5fd9de0df,0x800,0x219800)/\EFI\ubuntu\shimx64.efi
+      dp: 04 01 2a 00 01 00 00 00 00 08 00 00 00 00 00 00 00 98 21 00 00 00 00 00 85 ab de b7 e5 9a 46 41 9b d2 bf b5 fd 9d e0 df 02 02 / 04 04 34 00 5c 00 45 00 46 00 49 00 5c 00 75 00 62 00 75 00 6e 00 74 00 75 00 5c 00 73 00 68 00 69 00 6d 00 78 00 36 00 34 00 2e 00 65 00 66 00 69 00 00 00 / 7f ff 04 00
+‘### lsblk’
+NAME          SIZE FSTYPE   UUID                                 MOUNTPOINT
+loop0           4K squashfs                                      /snap/bare/5
+loop1       187,2M squashfs                                      /snap/chromium/3569
+loop2       185,9M squashfs                                      /snap/chromium/3593
+loop3        55,5M squashfs                                      /snap/core18/2999
+loop4        55,5M squashfs                                      /snap/core18/3084
+loop5        63,8M squashfs                                      /snap/core20/2922
+loop6        63,8M squashfs                                      /snap/core20/2866
+loop7          74M squashfs                                      /snap/core22/2987
+loop8        66,8M squashfs                                      /snap/core24/2124
+loop9        66,8M squashfs                                      /snap/core24/1643
+loop10         74M squashfs                                      /snap/core22/3129
+loop11       60,6M squashfs                                      /snap/core26/646
+loop12       50,7M squashfs                                      /snap/cups/1262
+loop13       60,7M squashfs                                      /snap/core26/750
+loop14       50,7M squashfs                                      /snap/cups/1277
+loop15       14,2M squashfs                                      /snap/desktop-security-center/206
+loop16      126,7M squashfs                                      /snap/drawio/310
+loop17      127,9M squashfs                                      /snap/drawio/311
+loop18      283,4M squashfs                                      /snap/firefox/9137
+loop19       12,7M squashfs                                      /snap/firmware-updater/258
+loop20       12,7M squashfs                                      /snap/firmware-updater/262
+loop21       19,1M squashfs                                      /snap/flutter/161
+loop22       19,1M squashfs                                      /snap/flutter/167
+loop23      164,8M squashfs                                      /snap/gnome-3-28-1804/198
+loop24      531,4M squashfs                                      /snap/gnome-42-2204/247
+loop25      531,5M squashfs                                      /snap/gnome-42-2204/263
+loop26      606,1M squashfs                                      /snap/gnome-46-2404/153
+loop27        616M squashfs                                      /snap/gnome-46-2404/177
+loop28        475M squashfs                                      /snap/gnome-core26/33
+loop29      473,1M squashfs                                      /snap/gnome-core26/35
+loop30       23,1M squashfs                                      /snap/keepassxc/1854
+loop31       91,7M squashfs                                      /snap/gtk-common-themes/1535
+loop32       22,1M squashfs                                      /snap/keepassxc/1988
+loop33        1,6G squashfs                                      /snap/kf6-core24/64
+loop34        444M squashfs                                      /snap/kf5-5-113-qt-5-15-11-core22/1
+loop35        1,6G squashfs                                      /snap/kf6-core24/69
+loop36        8,1M squashfs                                      /snap/kolourpaint/135
+loop37        8,1M squashfs                                      /snap/kolourpaint/139
+loop38        1,1G squashfs                                      /snap/libreoffice/386
+loop39        1,1G squashfs                                      /snap/libreoffice/388
+loop40        4,3M squashfs                                      /snap/lxqt-support-core24/19
+loop41        4,2M squashfs                                      /snap/lxqt-support-core24/21
+loop42        395M squashfs                                      /snap/mesa-2404/1165
+loop43        402M squashfs                                      /snap/mesa-2404/1839
+loop44      205,2M squashfs                                      /snap/mesa-2604/123
+loop45       78,4M squashfs                                      /snap/office365webdesktop/5
+loop46       18,4M squashfs                                      /snap/prompting-client/228
+loop47       11,6M squashfs                                      /snap/snap-store/1468
+loop48       11,7M squashfs                                      /snap/snap-store/1489
+loop49       44,7M squashfs                                      /snap/snapd/28254
+loop50       32,5M squashfs                                      /snap/snapd/28332
+loop51        828K squashfs                                      /snap/snapd-desktop-integration/387
+loop52        828K squashfs                                      /snap/snapd-desktop-integration/391
+loop53      222,3M squashfs                                      /snap/thunderbird/1282
+loop54      222,9M squashfs                                      /snap/thunderbird/1312
+loop55      460,6M squashfs                                      /snap/wine-platform-9-devel-core22/33
+loop56      579,5M squashfs                                      /snap/wine-platform-runtime-core22/110
+loop57      576,1M squashfs                                      /snap/wine-platform-runtime-core22/111
+nvme0n1     476,9G                                               
+├─nvme0n1p1     1G vfat     C9C9-1CBD                            /boot/efi
+└─nvme0n1p2 475,9G ext4     72e62ef2-cabb-4e72-9ae6-33147f0d01b5 /
+‘### cpu’
